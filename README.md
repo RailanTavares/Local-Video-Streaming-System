@@ -13,6 +13,7 @@
 
 A plataforma é dividida em dois componentes: a **Central de Transmissão (Admin)** e o **TV Player (Client)**.
 
+
 ### 🎮 Central de Transmissão (Painel Admin)
 
 * **📺 Gestão de Playlist:** Crie, ordene e agende playlists de vídeos com repetições e loop automático.
@@ -25,6 +26,7 @@ A plataforma é dividida em dois componentes: a **Central de Transmissão (Admin
 * **🖼️ Customização:** Envie logotipos personalizados e fundos para a tela de descanso ou modo rádio. Fallback automático caso não haja logo.
 * **🖥️ Aplicação Desktop:** A central abre como uma aplicação nativa de desktop usando `pywebview`.
 
+
 ### 📺 TV Player (Cliente)
 
 * **🔄 Sincronização em Tempo Real (SSE):** O player utiliza Server-Sent Events (SSE) para reagir instantaneamente a comandos da central sem recarregar a página.
@@ -32,12 +34,14 @@ A plataforma é dividida em dois componentes: a **Central de Transmissão (Admin
 * **📰 Sobreposições Dinâmicas:** Exibe letreiros e vinhetas de áudio perfeitamente alinhados com o conteúdo de fundo.
 * **⏰ Hora Certa (Visual):** Exibe a hora atual na tela em intervalos configuráveis para utilidade do cliente.
 * **Fallback Logo:** Exibe um logotipo personalizável quando não há conteúdo para reproduzir.
+  
 
 ## 🛠️ Stack Tecnológico (Stack)
 
 * **Back-end:** Python, Flask, `pywebview`, `gevent`.
 * **Front-end (Painel/Player):** HTML5 (Vanilla), CSS3, JavaScript (Vanilla), SSE (EventSource).
 * **Mídia:** Vídeos (.mp4, .webm), Áudios (.mp3, .mpeg, .wav), Imagens (.png).
+  
 
 ## 🚀 Como Iniciar (Get Started)
 
