@@ -70,19 +70,3 @@ O sistema foi desenhado para ser local e portátil.
     http://[IP_DO_SEU_COMPUTADOR]:5000/
     ```
 
-## 📁 Estrutura de Pastas (Folder Structure)
-
-O sistema cria automaticamente a estrutura de mídia na primeira execução.
-
-```text
-/
-├── central.py                # Arquivo principal Flask
-├── admin.html                # Interface da Central (Admin)
-├── index.html                # Interface do TV Player (Cliente)
-├── media/                    # [GERADA AUTOMATICAMENTE] Pasta raiz de mídia
-│   ├── logos/                # Armazena o logotipo (logo.png)
-│   ├── fundos/               # Armazena o fundo do relógio (clock_bg.png)
-│   ├── vinhetas/             # Armazena áudios curtos (jingles)
-│   ├── musicas/              # Armazena arquivos de música (rádio)
-│   └── [videos.mp4...]      # Vídeos da playlist na raiz da pasta media/
-└── ... outros arquivos ...
