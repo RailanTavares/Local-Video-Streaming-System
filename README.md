@@ -9,15 +9,6 @@
 <div align="center">
   <img src="logo.png" alt="Local Video Streaming System Logo" width="300" />
 </div>
-
-> [Português] Uma solução completa de sinalização digital e rádio interna local, desenvolvida em Python e Flask. Controle TVs remotamente na sua rede local sem depender da internet. Ideal para supermercados, varejos e redes de comunicação corporativa.
-
----
-
-[English] A complete local digital signage and in-store audio solution built with Python and Flask. Control TVs remotely on your local network without internet dependence. Perfect for supermarkets, retailers, and corporate communication networks.
-
----
-
 ## ✨ Recursos Principais (Features)
 
 A plataforma é dividida em dois componentes: a **Central de Transmissão (Admin)** e o **TV Player (Client)**.
