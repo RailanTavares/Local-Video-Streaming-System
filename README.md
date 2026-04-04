@@ -7,8 +7,9 @@
 [![Webview](https://img.shields.io/badge/pywebview-v3.0+-teal?style=flat-square&logo=visual-studio-code&logoColor=teal)](https://pywebview.flowrl.com/)
 
 <div align="center">
-  <img src="logo.png" alt="Local Video Streaming System Logo" width="300" />
+  <img src="logo_.png" alt="Local Video Streaming System Logo" width="300" />
 </div>
+
 ## ✨ Recursos Principais (Features)
 
 A plataforma é dividida em dois componentes: a **Central de Transmissão (Admin)** e o **TV Player (Client)**.
