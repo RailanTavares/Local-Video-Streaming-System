@@ -56,4 +56,24 @@ Ideal para lojas, recepções, salas de espera e qualquer ambiente que precise d
 | 🏷️ **Logo de fallback** | Mostra um logotipo personalizável quando não há conteúdo para reproduzir. |
 
 ---
+### 📱 NOVA IMPLEMENTAÇÃO  - Controle por Celular (QR Code)
 
+| Recurso | Descrição |
+|---|---|
+| 📷 **Conexão instantânea** | Clique no botão **Celular** e escaneie o QR Code para abrir o painel móvel no navegador. |
+| ✏️ **Edição em mobilidade** | Ajuste a programação e os controles essenciais sem precisar digitar endereços manualmente. |
+| 🔐 **Acesso para avaliação** | Permite validar a operação remota com a chave de licença configurada na Release. |
+
+---
+
+## 🚀 Como Usar
+
+### 1. Inicie a Central de Transmissão e Ative a Licença
+1. Execute o **SYS TV PRO** no computador principal.
+2. **Primeiro uso (ativação):** na tela inicial, informe a **chave de licença** disponibilizada na descrição da **Release** do GitHub para liberar o acesso ao sistema.
+
+### 2. Abra o TV Player na TV
+1. Conecte a Smart TV (ou TV Box) à mesma rede local do computador.
+2. Descubra o IPv4 do computador na rede (ex.: `192.168.0.15`) e abra no navegador da TV:
+   ```text
+   http://SEU_IP_DO_PC:PORTA/
