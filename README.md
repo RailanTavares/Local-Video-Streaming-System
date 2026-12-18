@@ -10,7 +10,6 @@
 [![Flask](https://img.shields.io/badge/flask-2.0+-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![pywebview](https://img.shields.io/badge/pywebview-3.0+-008080?style=flat-square)](https://pywebview.flowrl.com/)
 [![gevent](https://img.shields.io/badge/gevent-SSE-green?style=flat-square)](http://www.gevent.org/)
-[![License](https://img.shields.io/github/license/SEU_USUARIO/SEU_REPOSITORIO?style=flat-square&color=2ecc71)](LICENSE)
 [![Repo size](https://img.shields.io/github/repo-size/SEU_USUARIO/SEU_REPOSITORIO?style=flat-square&logo=github)](https://github.com/SEU_USUARIO/SEU_REPOSITORIO)
 
 [Recursos](#-recursos) •
